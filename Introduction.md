@@ -27,3 +27,4 @@
 4. Stem plot
 
 ![Image](https://matplotlib.org/stable/_images/sphx_glr_stem_plot_001.png)
+
