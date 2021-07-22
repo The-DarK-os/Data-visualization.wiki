@@ -1,9 +1,3 @@
-# Modules used 
-1. [Matplotlib](https://matplotlib.org/stable/contents.html)
-2. [Pandas](https://pandas.pydata.org/docs/user_guide/index.html#user-guide)
-3. [Numpy](https://numpy.org/devdocs/user/index.html)
-4. [Seaborn](https://seaborn.pydata.org/tutorial.html#)
-***
 # Numpy 
 `Numpy is a Linear Algebra library for python, used for complex calculations and working with arrays.`
 
