@@ -28,3 +28,25 @@
 
 ![Image](https://matplotlib.org/stable/_images/sphx_glr_stem_plot_001.png)
 
+---
+
+## Different types of analysis
+
+1. **Univariate** : In univariate analysis we will be using a single feature to analyze almost of its properties
+2. **Bivariate** : When we compare the data between exactly 2 features then its called bivariate
+3. **Multivariate** : Comparing more than 2 variables is called Multivariate.
+
+**We will be denoting each as (U) , (B) , (M)**
+
+## General plot types 
+
+i) > Scatter plot (B)
+ii) > Pair plot (M)
+iii) > Box plot (U)
+iv) > Violin plot(U)
+v) > Distribution plot (U)
+vi) > Joint plot(U) & (B)
+vii) > Bar chart (B)
+viii) > Line plot(B)
+
+---
