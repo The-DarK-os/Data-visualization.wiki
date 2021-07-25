@@ -40,13 +40,20 @@
 
 ## General plot types 
 
-i) > Scatter plot (B)
-ii) > Pair plot (M)
-iii) > Box plot (U)
-iv) > Violin plot(U)
-v) > Distribution plot (U)
-vi) > Joint plot(U) & (B)
-vii) > Bar chart (B)
-viii) > Line plot(B)
+i) `Scatter plot (B)`
+
+ii) `Pair plot (M)`
+
+iii) `Box plot (U)`
+
+iv) `Violin plot(U)`
+
+v) `Distribution plot (U)`
+
+vi) `Joint plot(U) & (B)`
+
+vii) `Bar chart (B)`
+
+viii) `Line plot(B)`
 
 ---
